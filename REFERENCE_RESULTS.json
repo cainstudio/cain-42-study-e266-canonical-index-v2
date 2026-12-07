@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e266-canonical-index-v2-2026-11-25",
+   "seal": "OMEGA-000000217",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_e266_offline.py",
+   "tail": "{\"schema\": \"cain42.e266.verify.v1\", \"checks\": 12, \"passed\": 12, \"failed\": [], \"totals\": {\"evolutions\": 23, \"seals\": 22, \"allowed\": 22, \"supported_hypotheses\": 74, \"hypotheses\": 130, \"external_review_obtained\": 0, \"open_code\": 16, \"other_sessions\": 7}}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  }
+ ]
+}
